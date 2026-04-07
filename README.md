@@ -1,4 +1,4 @@
-Aplicativo de Conscientização e Monitoramento Vacinal
+Aplicativo de Conscientização e Monitoramento Vacinal - teste
 1. Contexto e Motivação
    
 A baixa adesão à vacinação em diversas regiões e a crescente disseminação de informações falsas sobre imunização representam riscos significativos para a saúde pública. Além disso, a diversidade de perfis de usuários, incluindo diferenças de idade, escolaridade, experiência digital e familiaridade com dispositivos móveis, exige soluções tecnológicas acessíveis, inclusivas e confiáveis.
